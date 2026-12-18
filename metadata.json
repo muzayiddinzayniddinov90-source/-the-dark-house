@@ -1,0 +1,6 @@
+{
+  "name": "The Dark House",
+  "description": "A first-person 3D horror survival game set inside an abandoned house at night. Find the hidden key, manage your flashlight, evade the monster, and unlock the exit door.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
